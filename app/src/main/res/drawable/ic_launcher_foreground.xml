@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Diamond/Mortarboard top piece -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 L86,40 L54,54 L22,40 Z" />
+    <!-- Cap underpart -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M34,46 v8 c0,6 9,10 20,10 c11,0 20,-4 20,-10 v-8 L54,53 Z" />
+    <!-- Yellow gold tassel -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,40 L78,47 v13 c0,1.2 0.8,2.2 1.8,2.2 c1,0 1.8,-1 1.8,-2.2 v-14.2 Z" />
+    <!-- Tied scroll certificate at bottom margin -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M40,68 h28 c1.5,0 2.5,0.8 2.5,1.8 c0,1 -1,1.8 -2.5,1.8 h-28 C38.5,71.6 37.5,70.8 37.5,69.8 c0,-1 1,-1.8 2.5,-1.8 Z" />
+    <!-- Diploma tie/ribbon -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M52,68 h4 v3.6 h-4 Z" />
+</vector>

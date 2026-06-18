@@ -1,0 +1,6 @@
+{
+  "name": "College App",
+  "description": "A comprehensive college assistant app featuring Notes, College Portal info, Group Chat room, Class TODO lists, Events scheduler, and an AI Campus Chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
